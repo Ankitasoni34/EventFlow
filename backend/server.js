@@ -95,6 +95,8 @@ app.delete("/api/events/:id", async (req, res) => {
   res.json({ message: "Event deleted successfully" });
 });
 
-app.listen(5000, () => {
-  console.log("EventFlow backend running on port 5000");
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`EventFlow backend running on port ${PORT}`);
 });
