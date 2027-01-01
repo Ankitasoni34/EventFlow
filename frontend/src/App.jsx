@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api/events";
+const API = "https://eventflow-backend-jugx.onrender.com/api/events";
 
 function App() {
   const [events, setEvents] = useState([]);
